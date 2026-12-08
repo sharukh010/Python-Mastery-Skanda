@@ -1,0 +1,9 @@
+Write a program which takes person name, relationship and another person name. 
+
+sample input: 
+Enter the person name: Alex 
+Enter your name: Bob
+Enter your relationship with person: Brother   
+
+sample output: 
+Hi, I am Bob. I am Alex's Brother. 
