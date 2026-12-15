@@ -1,0 +1,8 @@
+Write a program which takes two numbers one is integer the other is float value your task is to multilply both of them and print the result 
+
+sample input: 
+Enter a integer value: 10 
+Enter a decimal value: 4.3
+
+sample output: 
+Result: 43 
