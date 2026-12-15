@@ -1,0 +1,8 @@
+Write a program which takes two numbers as input and prints which one is greater 
+
+sample input: 
+Number 1: 10 
+Number 2: 20 
+
+sample output: 
+20 is big 
